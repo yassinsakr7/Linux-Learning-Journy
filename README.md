@@ -1,7 +1,7 @@
 # Linux-Learning-Journey
 My Linux &amp; DevOps Journey
 
-# My Linux & DevOps Journey: From Zero to Pro
+# My Linux & DevOps Journey:
 
 > "Documenting my daily progress, labs, and terminal adventures while mastering Linux fundamentals for DevOps."
 
