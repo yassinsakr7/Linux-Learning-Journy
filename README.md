@@ -1,2 +1,2 @@
-# Linux-Learning-Journy
+# Linux-Learning-Journey
 My Linux &amp; DevOps Journey
